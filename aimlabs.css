@@ -1,0 +1,208 @@
+/* Skin personalizada GameSir G7 Pro 8K Aimlabs Edition */
+.controller.xbox {
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: 750px 530px;
+    width: 750px;
+    height: 530px;
+}
+
+.xbox.disconnected {
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: 750px 530px;
+    opacity: 0.5;
+}
+
+.xbox.disconnected div {
+    display: none;
+}
+
+/* Joysticks móviles */
+.xbox .stick {
+    position: absolute;
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: contain;
+    height: 82px;
+    width: 82px;
+}
+
+.xbox .stick.pressed {
+    filter: brightness(1.3) drop-shadow(0 0 6px #00f0ff);
+}
+
+.xbox .stick.left {
+    top: 170px;
+    left: 162px;
+}
+
+.xbox .stick.right {
+    top: 263px;
+    left: 441px;
+}
+
+/* Botones A, B, X, Y */
+.xbox .button {
+    position: absolute;
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: contain;
+    width: 52px;
+    height: 52px;
+    opacity: 0;
+}
+
+.xbox .button.pressed {
+    opacity: 1;
+}
+
+.xbox .a {
+    top: 256px;
+    left: 536px;
+}
+
+.xbox .b {
+    top: 211px;
+    left: 583px;
+}
+
+.xbox .x {
+    top: 211px;
+    left: 488px;
+}
+
+.xbox .y {
+    top: 166px;
+    left: 536px;
+}
+
+/* Cruceta (D-Pad) */
+.xbox .dpad {
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    top: 252px;
+    left: 226px;
+}
+
+.xbox .face {
+    position: absolute;
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: contain;
+    width: 42px;
+    height: 42px;
+    opacity: 0;
+}
+
+.xbox .face.pressed {
+    opacity: 1;
+}
+
+.xbox .face.up {
+    top: 0px;
+    left: 34px;
+}
+
+.xbox .face.down {
+    bottom: 0px;
+    left: 34px;
+}
+
+.xbox .face.left {
+    top: 34px;
+    left: 0px;
+}
+
+.xbox .face.right {
+    top: 34px;
+    right: 0px;
+}
+
+/* Gatillos y Bumpers (LB, RB, LT, RT) */
+.xbox .bumper {
+    position: absolute;
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: 110px 40px;
+    width: 110px;
+    height: 40px;
+    opacity: 0;
+}
+
+.xbox .bumper.pressed {
+    opacity: 1;
+}
+
+.xbox .bumper.left {
+    top: 72px;
+    left: 160px;
+}
+
+.xbox .bumper.right {
+    top: 72px;
+    right: 160px;
+}
+
+.xbox .triggers {
+    width: 446px;
+    height: 60px;
+    position: absolute;
+    left: 152px;
+    top: 35px;
+}
+
+.xbox .trigger {
+    width: 90px;
+    height: 50px;
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: contain;
+    opacity: 0;
+}
+
+.xbox .trigger.left {
+    float: left;
+}
+
+.xbox .trigger.right {
+    float: right;
+}
+
+/* Botones centrales (Start / Back / Guide) */
+.xbox .arrows {
+    position: absolute;
+    width: 140px;
+    height: 40px;
+    top: 175px;
+    left: 305px;
+}
+
+.xbox .back, .xbox .start {
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: contain;
+    width: 34px;
+    height: 34px;
+    opacity: 0;
+}
+
+.xbox .back.pressed, .xbox .start.pressed {
+    opacity: 1;
+}
+
+.xbox .back {
+    float: left;
+}
+
+.xbox .start {
+    float: right;
+}
+
+.xbox .meta {
+    position: absolute;
+    background: url(https://githubusercontent.com) no-repeat center center;
+    background-size: contain;
+    width: 54px;
+    height: 54px;
+    top: 165px;
+    left: 348px;
+    opacity: 0;
+}
+
+.xbox .meta.pressed {
+    opacity: 1;
+}
