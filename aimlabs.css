@@ -1,13 +1,13 @@
 /* Skin personalizada GameSir G7 Pro 8K Aimlabs Edition */
 .controller.xbox {
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/base.png) no-repeat center center;
     background-size: 750px 530px;
     width: 750px;
     height: 530px;
 }
 
 .xbox.disconnected {
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/base.png) no-repeat center center;
     background-size: 750px 530px;
     opacity: 0.5;
 }
@@ -16,10 +16,10 @@
     display: none;
 }
 
-/* Joysticks móviles */
+/* Joysticks moviles */
 .xbox .stick {
     position: absolute;
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/stick.png) no-repeat center center;
     background-size: contain;
     height: 82px;
     width: 82px;
@@ -42,7 +42,7 @@
 /* Botones A, B, X, Y */
 .xbox .button {
     position: absolute;
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/highlight.png) no-repeat center center;
     background-size: contain;
     width: 52px;
     height: 52px;
@@ -84,7 +84,7 @@
 
 .xbox .face {
     position: absolute;
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/highlight.png) no-repeat center center;
     background-size: contain;
     width: 42px;
     height: 42px;
@@ -118,7 +118,7 @@
 /* Gatillos y Bumpers (LB, RB, LT, RT) */
 .xbox .bumper {
     position: absolute;
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/highlight.png) no-repeat center center;
     background-size: 110px 40px;
     width: 110px;
     height: 40px;
@@ -150,7 +150,7 @@
 .xbox .trigger {
     width: 90px;
     height: 50px;
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/highlight.png) no-repeat center center;
     background-size: contain;
     opacity: 0;
 }
@@ -173,7 +173,7 @@
 }
 
 .xbox .back, .xbox .start {
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/highlight.png) no-repeat center center;
     background-size: contain;
     width: 34px;
     height: 34px;
@@ -194,7 +194,7 @@
 
 .xbox .meta {
     position: absolute;
-    background: url(https://githubusercontent.com) no-repeat center center;
+    background: url(https://raw.githubusercontent.com/angelugo19/g7-pro-aimlabs-skin/main/highlight.png) no-repeat center center;
     background-size: contain;
     width: 54px;
     height: 54px;
